@@ -1,6 +1,5 @@
-<img src="https://raw.githubusercontent.com/thrasher-/gocryptotrader/master/web/src/assets/images/page-logo.png" width="300"  />
 
-# Welcome to the GoCryptoTrader wiki!
+# <img src="https://github.com/thrasher-/gocryptotrader/blob/master/web/src/assets/images/gctlogo-notext.svg" width="40"  /> Welcome to the GoCryptoTrader wiki! <img src="https://github.com/thrasher-/gocryptotrader/blob/master/web/src/assets/images/gctlogo-notext.svg" width="40"  />
 
 ## General Information
 - What is GoCryptoTrader?
