@@ -32,6 +32,7 @@
   - API usage
     - How to create API keys
     - API requirements per exchange 
+    - Endpoint documentation
   - Portfolio management
     - Wallets
 ## Troubleshooting
