@@ -1,5 +1,3 @@
-
-## Exchange Support Table
 NOTE: If there is any discrepency between the below table and [the readme](https://github.com/thrasher-/gocryptotrader/blob/master/README.md), then trust the readme
 
 
