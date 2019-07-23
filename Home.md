@@ -3,6 +3,7 @@
 
 ## General Information
 - [What is GoCryptoTrader?](https://github.com/thrasher-/gocryptotrader/wiki/What-is-GoCryptoTrader%3F) 
+  - [What sets it apart?](https://github.com/thrasher-/gocryptotrader/wiki/What-is-GoCryptoTrader%3F#what-sets-it-apart) 
 - [Supported Exchanges](https://github.com/thrasher-/gocryptotrader/wiki/Supported-Exchanges)
 
 ## How to Install
