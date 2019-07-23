@@ -4,3 +4,6 @@ GoCryptoTrader is an application written in [Golang](http://golang.org/) to moni
 
 # But what can I do with it?
 Our [API documentation](https://api.gocryptotrader.app/) highlights the ways a user can interact with GoCryptoTrader
+
+# What sets it apart?
+We cover the full API implementation and unify it under the wrapper
