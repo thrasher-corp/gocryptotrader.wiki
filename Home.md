@@ -10,11 +10,9 @@
   - [Requirements](https://github.com/thrasher-/gocryptotrader/wiki/Installation-Guide#requirements)
   - [Downloading](https://github.com/thrasher-/gocryptotrader/wiki/Installation-Guide#downloading)
   - [Installation](https://github.com/thrasher-/gocryptotrader/wiki/Installation-Guide#installation)
+  - [First run](https://github.com/thrasher-/gocryptotrader/wiki/Installation-Guide#first-run)
 
 ## How to use
-- [First run](https://github.com/thrasher-/gocryptotrader/wiki/First-Run)
-  - [Encryption](https://github.com/thrasher-/gocryptotrader/wiki/First-Run#encryption)
-  - [Config location](https://github.com/thrasher-/gocryptotrader/wiki/First-Run#config-location)
 - Config management
   - Webserver
   - Connection monitor
