@@ -1,4 +1,5 @@
 # Requirements
+- Golang ([Windows installer](https://linkify.me/J1128Sz))
 - Golang ([Download](https://golang.org/dl/))
 - Git ([Tutorial/Download](https://www.atlassian.com/git/tutorials/install-git))
 - GoModules enabled ([Tutorial](https://www.kablamo.com.au/blog/2018/12/10/just-tell-me-how-to-use-go-modules))
