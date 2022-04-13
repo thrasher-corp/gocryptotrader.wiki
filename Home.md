@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 
 # <img src="https://github.com/thrasher-/gocryptotrader/blob/master/web/src/assets/images/gctlogo-notext.svg" width="40"  /> Welcome to the GoCryptoTrader wiki! <img src="https://github.com/thrasher-/gocryptotrader/blob/master/web/src/assets/images/gctlogo-notext.svg" width="40"  />
 
